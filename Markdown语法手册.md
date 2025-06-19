@@ -13,6 +13,16 @@
   ```
 </details>
 
-
+## 等比数列的求和公为：
+```math
+\Large
+\begin{equation}
+\label{eg}S_n = 
+\left\{\begin{aligned}
+& u_1 \cdot \frac{r^n-1}{r-1} & \textit{if\ }r \neq 1, \\
+& u_1 n & \textit{if } r = 1.
+\end{aligned}\right.
+\end{equation}
+```
 
 [Home](https://github.com/dingdalei/Math/wiki)
