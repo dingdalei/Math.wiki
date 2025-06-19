@@ -17,7 +17,7 @@
 ```math
 \Large
 \begin{equation}
-\label{eg}S_n = 
+S_n = 
 \left\{\begin{aligned}
 & u_1 \cdot \frac{r^n-1}{r-1} & \textit{if\ }r \neq 1, \\
 & u_1 n & \textit{if } r = 1.
