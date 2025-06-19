@@ -1,6 +1,4 @@
-* 公式｜[Creat](https://github.com/dingdalei/VBA/wiki/%E5%88%9B%E5%BB%BA%E6%96%87%E6%9C%AC%E6%96%87%E4%BB%B6)
-
-｜[7z_unzip](https://gist.github.com/dingdalei/46c138bd8728ec31c63a64900ca6a2d9)
+* 公式｜[等差数列](https://github.com/dingdalei/Math.wiki.git)
 * 习题｜[Creat](https://gist.github.com/dingdalei/748ca728fd68a9891b719dc278e75501)
 ｜[Copy](https://gist.github.com/dingdalei/40e8ce7acb5dfcad493dce0d9ff43549)
 ｜[Copy_Certain_Files](https://gist.github.com/dingdalei/3431d5f5a47740d17753da77a9a94651)
