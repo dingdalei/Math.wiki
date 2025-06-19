@@ -10,7 +10,7 @@
 * Access | [导Table至文本](https://gist.github.com/dingdalei/a47f017896d6d7dea87a2bdac88ba8ef)
 * VBA shell｜[Run an.exe](https://gist.github.com/dingdalei/b76356432a16c19fcba71e7bb911d174)
 * ADO Recordset｜[w3school](http://www.w3school.com.cn/ado/ado_ref_recordset.asp)
-* 参考｜[Markdown语法手册](https://gist.github.com/dingdalei/8bf15721e4797beed1a99c06de5ec109)]
+* 参考｜[Markdown语法手册](https://github.com/dingdalei/Math.wiki.git)
 ｜[Save File Dialog](https://github.com/dingdalei/VBA/wiki/Save-File-Dialog)
 ｜[IfFileExist](https://github.com/dingdalei/VBA/wiki/IfFileExist)
 ｜[Copy](https://gist.github.com/dingdalei/58a4fa9bfee97688b13e2cf3017d84b1)
