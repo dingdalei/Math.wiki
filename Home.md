@@ -1,4 +1,4 @@
-* 公式｜[等差数列](https://github.com/dingdalei/Math.wiki.git)
+* 公式｜[等差数列](https://github.com/dingdalei/Math/wiki/%E7%AD%89%E5%B7%AE%E6%95%B0%E5%88%97)
 * 习题｜[Creat](https://gist.github.com/dingdalei/748ca728fd68a9891b719dc278e75501)
 ｜[Copy](https://gist.github.com/dingdalei/40e8ce7acb5dfcad493dce0d9ff43549)
 ｜[Copy_Certain_Files](https://gist.github.com/dingdalei/3431d5f5a47740d17753da77a9a94651)
